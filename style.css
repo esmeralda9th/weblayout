@@ -1,0 +1,65 @@
+body {
+    margin: 3px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: green;
+    padding: 7px;
+    text-align: center;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 0px;
+    margin: 0;
+}
+
+nav li {
+    list-style: none;
+}
+
+nav{
+    background: lightblue;
+    padding: 10px;
+    column-gap: 20px;
+    border-bottom: 2px solid lightblue;
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+main {
+    flex: 3;
+}
+
+aside {
+    flex: 1;
+    background: lightgreen;
+    padding: 20px;  
+}
+
+aside input {
+    width: 90%;
+    padding: 3px;
+}
+
+footer {
+    background: rgb(150, 88, 60);
+    color: white;
+    text-align: center;
+    padding: 8px;
+    margin-top: auto;
+}
